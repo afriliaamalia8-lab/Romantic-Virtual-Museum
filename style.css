@@ -1,0 +1,798 @@
+:root {
+  --crimson: #6d0d0d;
+  --crimson-dark: #450505;
+  --parchment: #f5ebd9;
+  --parchment-dark: #e6d3b3;
+  --gold: #d4af37;
+  --gold-light: #f3d778;
+  --gold-dark: #8c6b15;
+  --wood: #542d16;
+  --text-dark: #2c1608;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  background-color: var(--crimson-dark);
+  color: var(--parchment);
+  overflow-x: hidden;
+}
+
+/* Navigasi Atas */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #1a1212;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  font-family: sans-serif;
+  font-size: 13px;
+}
+
+.brand {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.nav-links.hidden {
+  display: none;
+}
+
+.nav-btn {
+  background: transparent;
+  color: #ccc;
+  border: 1px solid transparent;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  background: rgba(212, 175, 55, 0.2);
+  color: var(--gold-light);
+  border-color: var(--gold);
+}
+
+.toggle-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Sistem Halaman */
+.page {
+  display: none;
+  min-height: calc(100vh - 45px);
+  position: relative;
+  animation: fadeIn 0.45s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 24px 70px;
+}
+
+/* Latar Belakang */
+.bg-crimson-damask {
+  background-color: var(--crimson);
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.04) 2px, transparent 0),
+    radial-gradient(circle at 75% 75%, rgba(0, 0, 0, 0.18) 3px, transparent 0);
+  background-size: 40px 40px;
+}
+
+.bg-parchment {
+  background-color: var(--parchment);
+  color: var(--text-dark);
+  background-image: radial-gradient(rgba(140, 107, 21, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.bg-love-pattern {
+  background-color: #faf4ea;
+  color: var(--text-dark);
+  background-image: repeating-linear-gradient(
+    -15deg,
+    rgba(180, 140, 100, 0.07) 0px,
+    rgba(180, 140, 100, 0.07) 2px,
+    transparent 2px,
+    transparent 28px
+  );
+}
+
+/* Bingkai Emas Klasik */
+.gold-frame {
+  border: 10px solid var(--gold);
+  box-shadow:
+    inset 0 0 0 3px var(--gold-dark),
+    0 12px 25px rgba(0, 0, 0, 0.45);
+  background: #1f140d;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gold-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gold-frame.clickable {
+  cursor: pointer;
+}
+
+.gold-frame.clickable:hover {
+  transform: scale(1.04);
+  box-shadow:
+    inset 0 0 0 3px var(--gold-light),
+    0 16px 32px rgba(212, 175, 55, 0.35);
+}
+
+.oval-gold-frame {
+  width: 210px;
+  height: 270px;
+  border-radius: 50%;
+  border: 10px solid var(--gold);
+  box-shadow: inset 0 0 0 3px var(--gold-dark), 0 10px 20px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.oval-gold-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* PAGE 1: Museum Date Ticket */
+.invitation-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  min-height: 75vh;
+}
+
+.hero-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(3.2rem, 6vw, 5.2rem);
+  color: var(--gold-light);
+  line-height: 1.05;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.badge-miss {
+  display: inline-block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  background: var(--gold-light);
+  color: var(--crimson-dark);
+  padding: 4px 14px;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
+.subtitle-serif {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #fff;
+}
+
+.small-note {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--parchment-dark);
+}
+
+.ticket-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.ticket-btn {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--crimson-dark);
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 12px 30px;
+  border: 2px dashed var(--crimson-dark);
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s;
+}
+
+.ticket-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+.invitation-right {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.museum-ticket {
+  width: 210px;
+  background: var(--parchment);
+  color: var(--text-dark);
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.5);
+}
+
+.museum-ticket img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  margin: 8px 0;
+  border: 1px solid var(--gold-dark);
+}
+
+.ticket-header,
+.ticket-footer {
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed var(--wood);
+  border-bottom: 1px dashed var(--wood);
+  padding: 4px 0;
+}
+
+.card-tilt-left { transform: rotate(-6deg); }
+.card-tilt-right { transform: rotate(5deg) translateY(15px); }
+
+.wood-wainscot {
+  height: 75px;
+  background: repeating-linear-gradient(
+    90deg,
+    #4b2510 0px,
+    #5e3016 28px,
+    #361909 30px
+  );
+  border-top: 6px solid #754122;
+}
+
+/* PAGE 2: Editorial + Curtains + Gallery */
+.editorial-hero {
+  text-align: center;
+  padding: 50px 20px 20px;
+}
+
+.top-tag {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.8rem;
+  color: var(--gold-light);
+}
+
+.editorial-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  color: var(--gold-light);
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.italic-small {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+}
+
+.date-stamp {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 4px;
+  margin-top: 8px;
+  color: var(--parchment);
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.editorial-heading {
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.script-accent {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.3rem;
+  color: var(--gold-light);
+  text-transform: none;
+}
+
+.photo-collage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.photo-collage img,
+.wide-photo {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border: 2px solid rgba(212, 175, 55, 0.5);
+}
+
+.editorial-text {
+  margin-top: 16px;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: var(--parchment);
+}
+
+/* Tirai Merah */
+.curtain-stage {
+  position: relative;
+  background: radial-gradient(circle at top, #8f1414, #3a0404 75%);
+  padding: 60px 20px;
+  text-align: center;
+  overflow: hidden;
+  border-top: 4px solid var(--gold-dark);
+  border-bottom: 4px solid var(--gold-dark);
+}
+
+.curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  background: repeating-linear-gradient(
+    90deg,
+    #7a0909 0px,
+    #a81111 18px,
+    #4c0303 34px
+  );
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+.curtain.left { left: 0; border-bottom-right-radius: 60px; }
+.curtain.right { right: 0; border-bottom-left-radius: 60px; }
+
+.spotlight-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  color: var(--gold-light);
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.spotlight-frames {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 2;
+}
+
+.spotlight-frames .gold-frame {
+  width: 220px;
+  height: 270px;
+}
+
+/* Ruang Galeri Interaktif */
+.interactive-gallery-room {
+  position: relative;
+  padding: 60px 20px 130px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.gallery-wall {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.gallery-item {
+  text-align: center;
+}
+
+.gallery-item .gold-frame {
+  height: 190px;
+}
+
+.gallery-item.pos-center {
+  grid-row: span 2;
+}
+
+.gallery-item.pos-center .gold-frame.large {
+  height: 290px;
+}
+
+.frame-label {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--gold-light);
+  font-family: 'Cinzel', serif;
+}
+
+.velvet-rope-barrier {
+  margin-top: 40px;
+  height: 14px;
+  border-radius: 20px;
+  background: linear-gradient(90deg, var(--gold), #9e0b0b, var(--gold), #9e0b0b, var(--gold));
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.6);
+}
+
+.gallery-hint {
+  position: absolute;
+  right: 30px;
+  bottom: 35px;
+  background: var(--parchment);
+  color: var(--text-dark);
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  padding: 10px 20px;
+  border: 2px solid var(--gold-dark);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Tombol BACK */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #c97b4b, #9c4a21);
+  color: #fff;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  padding: 10px 26px;
+  border: 2px solid var(--gold-dark);
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  transform: scale(1.05);
+  background: var(--crimson);
+}
+
+/* PAGE 3: 10 Things I Love */
+.top-scrapbook-header {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.scrapbook-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  color: #7c3b1e;
+  line-height: 1.1;
+}
+
+.script-inline {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+}
+
+.scrapbook-photos-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.scrapbook-photos-row img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ten-things-grid {
+  display: grid;
+  grid-template-columns: 1fr 260px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.reason-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fffdf9;
+  border: 1.5px solid var(--gold);
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
+.reason-card .num {
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #9c4a21;
+  min-width: 28px;
+}
+
+.center-oval-portrait {
+  text-align: center;
+}
+
+/* PAGE 4: Grateful For */
+.grateful-hero {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto 30px;
+}
+
+.wide-frame {
+  height: 320px;
+}
+
+.overlay-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.4rem;
+  color: #8c431d;
+  text-shadow: 2px 2px 0 #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.overlay-script.top-left { margin-bottom: -24px; }
+.overlay-script.bottom-right { text-align: right; margin-top: -24px; }
+
+.quote-banners {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+  margin: 0 auto 35px;
+}
+
+.banner-box {
+  background: #f2c97d;
+  border: 2px solid #9c5b25;
+  padding: 14px 20px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: 6px;
+}
+
+.four-grid-memories {
+  display: grid;
+  grid-template-columns: 1fr 280px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.center-four-photos {
+  grid-row: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  border: 6px solid var(--gold-dark);
+  padding: 6px;
+  background: #fff;
+}
+
+.center-four-photos img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.memory-note h4 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.9rem;
+  color: #7c3b1e;
+}
+
+.center-action {
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* PAGE 5: Anniversary */
+.hero-anniv-frame {
+  max-width: 650px;
+  height: 320px;
+  margin: 0 auto 24px;
+}
+
+.anniv-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.4rem;
+  text-align: center;
+  color: #6e352c;
+}
+
+.anniv-desc {
+  max-width: 680px;
+  margin: 12px auto 36px;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.oval-trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.offset-down {
+  transform: translateY(25px);
+}
+
+/* PAGE 6: Favorite Moments */
+.moments-collage-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.moments-collage-top .small { width: 160px; height: 160px; }
+.moments-collage-top .medium { width: 240px; height: 260px; }
+
+.wood-board-card {
+  background: linear-gradient(135deg, #4b2510, #2e1508);
+  color: var(--parchment);
+  border: 8px solid #7d4726;
+  border-radius: 10px;
+  padding: 32px;
+  max-width: 780px;
+  margin: 0 auto;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+}
+
+.board-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.8rem;
+  color: var(--gold-light);
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.moments-list {
+  padding-left: 24px;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+/* PAGE 7: Wishes for Us */
+.wishes-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.wishes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.wish-box {
+  background: #fff;
+  border: 1px solid var(--gold);
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  font-size: 1.05rem;
+}
+
+.wishes-cake-panel {
+  text-align: center;
+}
+
+.wishes-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.1rem;
+  color: #7a1c1c;
+  margin-bottom: 16px;
+}
+
+.cake-card {
+  position: relative;
+  display: inline-block;
+  border: 8px solid var(--gold);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.cake-card img {
+  width: 290px;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.cake-tag {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.92);
+  color: #7a1c1c;
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.7rem;
+  padding: 4px 18px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* Responsif untuk Layar HP */
+@media (max-width: 850px) {
+  .invitation-layout,
+  .editorial-grid,
+  .ten-things-grid,
+  .four-grid-memories,
+  .wishes-layout,
+  .top-scrapbook-header {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-wall,
+  .oval-trio {
+    grid-template-columns: 1fr;
+  }
+
+  .offset-down {
+    transform: none;
+  }
+
+  .curtain {
+    width: 45px;
+  }
+}
+
+
