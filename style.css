@@ -190,7 +190,7 @@ body {
   object-fit: contain;
 }
 
-/* PAGE 1: Museum Pass */
+/* PAGE 1: Museum Pass (Tiket Tanpa Gambar) */
 .invitation-layout {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -271,12 +271,48 @@ body {
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.5);
 }
 
-.museum-ticket img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  margin: 8px 0;
-  border: 1px solid var(--gold-dark);
+.museum-ticket.ticket-text-only {
+  width: 235px;
+  min-height: 295px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.museum-ticket.ticket-text-only:hover {
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.58);
+}
+
+.ticket-body {
+  text-align: center;
+  padding: 18px 6px;
+  border-top: 1px solid rgba(84, 45, 22, 0.25);
+  border-bottom: 1px solid rgba(84, 45, 22, 0.25);
+  margin: 10px 0;
+}
+
+.ticket-ornament {
+  color: var(--gold-dark);
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.ticket-main-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--crimson);
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.ticket-subcopy {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--text-dark);
 }
 
 .ticket-header,
@@ -689,7 +725,7 @@ body {
   margin-top: 24px;
 }
 
-/* PAGE 5: Terima Kasih Mentor & Kalimat Sastra */
+/* PAGE 5: Terima Kasih Mentor, Kalimat Sastra & 5 Foto Kedua Mentor */
 .hero-anniv-frame {
   max-width: 650px;
   height: 320px;
@@ -734,15 +770,31 @@ body {
   line-height: 1.68;
 }
 
-.oval-trio {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  margin-bottom: 24px;
+.mentor-second-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 28px;
 }
 
-.offset-down {
-  transform: translateY(22px);
+.mentor-second-card {
+  width: 195px;
+  text-align: center;
+}
+
+.mentor-second-card .oval-gold-frame {
+  width: 175px;
+  height: 225px;
+}
+
+.mentor-second-label {
+  display: block;
+  margin-top: 10px;
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #6e352c;
 }
 
 /* PAGE 6: Momen Favorit */
