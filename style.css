@@ -168,12 +168,26 @@ body {
   box-shadow: inset 0 0 0 3px var(--gold-dark), 0 10px 20px rgba(0, 0, 0, 0.25);
   overflow: hidden;
   margin: 0 auto;
+  background: #fdf8f0;
 }
 
 .oval-gold-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Lingkaran Khusus Logo di Tengah Page 3 */
+.oval-gold-frame.logo-oval {
+  width: 235px;
+  height: 235px;
+  border-radius: 50%;
+  padding: 6px;
+}
+
+.oval-gold-frame.logo-oval img {
+  border-radius: 50%;
+  object-fit: contain;
 }
 
 /* PAGE 1: Museum Pass */
@@ -557,7 +571,7 @@ body {
 
 .ten-things-grid {
   display: grid;
-  grid-template-columns: 1fr 250px 1fr;
+  grid-template-columns: 1fr 255px 1fr;
   gap: 22px;
   align-items: center;
 }
@@ -675,7 +689,7 @@ body {
   margin-top: 24px;
 }
 
-/* PAGE 5: Terima Kasih Mentor */
+/* PAGE 5: Terima Kasih Mentor & Kalimat Sastra */
 .hero-anniv-frame {
   max-width: 650px;
   height: 320px;
@@ -687,6 +701,29 @@ body {
   font-size: 3.2rem;
   text-align: center;
   color: #6e352c;
+}
+
+.literary-letter {
+  max-width: 740px;
+  margin: 18px auto 24px;
+  background: #fffdf8;
+  border-left: 5px solid var(--gold);
+  border-right: 5px solid var(--gold);
+  border-radius: 10px;
+  padding: 26px 28px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  font-style: italic;
+  font-size: 1.18rem;
+  line-height: 1.75;
+  color: var(--text-dark);
+}
+
+.literary-letter p {
+  margin-bottom: 12px;
+}
+
+.literary-letter p:last-child {
+  margin-bottom: 0;
 }
 
 .anniv-desc {
@@ -813,6 +850,56 @@ body {
   padding: 4px 18px;
   border-radius: 20px;
   white-space: nowrap;
+}
+
+/* PAGE 8: Galeri 40 Anggota */
+.friends-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.friends-subtitle {
+  margin-top: 8px;
+  font-size: 1.15rem;
+  color: #4a2b14;
+}
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 18px;
+}
+
+.friend-card {
+  background: #fffdf9;
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.friend-card img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--gold-dark);
+  margin-bottom: 8px;
+}
+
+.friend-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+}
+
+.friend-region {
+  font-size: 0.85rem;
+  color: #8c431d;
+  font-weight: 600;
+  margin-top: 2px;
 }
 
 /* Responsif Layar HP */
