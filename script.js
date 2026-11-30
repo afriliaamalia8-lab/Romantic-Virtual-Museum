@@ -1,4 +1,4 @@
-// Navigasi antar halaman (Page 1 sampai Page 7)
+// Navigasi antar halaman (Page 1 sampai Page 8)
 function goToPage(pageId) {
   const pages = document.querySelectorAll('.page');
   pages.forEach((page) => {
