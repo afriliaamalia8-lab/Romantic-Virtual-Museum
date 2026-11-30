@@ -32,7 +32,7 @@
 
   <main id="app">
 
-    <!-- PAGE 1: Museum Pass / Undangan Pameran -->
+    <!-- PAGE 1: Museum Pass / Undangan Pameran (Tiket Tanpa Gambar) -->
     <section id="page-1" class="page active bg-crimson-damask">
       <div class="container invitation-layout">
         <div class="invitation-left">
@@ -44,20 +44,35 @@
           </div>
         </div>
         <div class="invitation-right">
-          <div class="museum-ticket card-tilt-left">
-            <div class="ticket-header">VIP PASS • MENTOR APPRECIATION</div>
-            <img src="gmeet-1.jpeg" alt="Google Meet Session 1" />
+          <div class="museum-ticket ticket-text-only card-tilt-left" onclick="goToPage('page-2')">
+            <div class="ticket-header">
+              <span>ADMIT ONE • VIP PASS</span>
+              <span>NO. 001</span>
+            </div>
+            <div class="ticket-body">
+              <div class="ticket-ornament">✦</div>
+              <div class="ticket-main-title">Mentor Appreciation</div>
+              <p class="ticket-subcopy">Ruang kenangan &amp; rasa terima kasih untuk Kakak Mentor Edukasi &amp; Literasi.</p>
+            </div>
             <div class="ticket-footer">
               <span>EDUKASI &amp; LITERASI</span>
               <span>BATCH 4</span>
             </div>
           </div>
-          <div class="museum-ticket card-tilt-right">
-            <div class="ticket-header">SPECIAL GALLERY • MEMORY ARCHIVE</div>
-            <img src="gmeet-2.jpeg" alt="Google Meet Session 2" />
+
+          <div class="museum-ticket ticket-text-only card-tilt-right" onclick="goToPage('page-2')">
+            <div class="ticket-header">
+              <span>GALLERY PASS • ARCHIVE</span>
+              <span>NO. 002</span>
+            </div>
+            <div class="ticket-body">
+              <div class="ticket-ornament">❖</div>
+              <div class="ticket-main-title">Memory Scrapbook</div>
+              <p class="ticket-subcopy">Kisah diskusi, tawa, doa, dan kebersamaan 40 anggota lintas daerah.</p>
+            </div>
             <div class="ticket-footer">
-              <span>OUR MENTORS</span>
-              <span>THANK YOU</span>
+              <span>VIRTUAL MUSEUM</span>
+              <span>WELCOME</span>
             </div>
           </div>
         </div>
@@ -134,35 +149,35 @@
         <div class="gallery-wall">
           <div class="gallery-item pos-1" onclick="goToPage('page-3')" title="Buka: 10 Hal yang Kami Syukuri">
             <div class="gold-frame clickable">
-              <img src="logo-divisi.jpeg" alt="10 Hal yang Kami Syukuri" />
+              <img src="10halsyukur.jpeg" alt="10 Hal yang Kami Syukuri" />
             </div>
             <span class="frame-label">10 Hal yang Kami Syukuri</span>
           </div>
 
           <div class="gallery-item pos-2" onclick="goToPage('page-4')" title="Buka: Syukur Selama di Divisi">
             <div class="gold-frame clickable">
-              <img src="gmeet-1.jpeg" alt="Syukur Selama di Divisi" />
+              <img src="halsyukur.jpeg" alt="Syukur Selama di Divisi" />
             </div>
             <span class="frame-label">Hal yang Kami Syukuri</span>
           </div>
 
           <div class="gallery-item pos-center" onclick="goToPage('page-5')" title="Buka: Terima Kasih Kakak Mentor">
             <div class="gold-frame clickable large">
-              <img src="gmeet-2.jpeg" alt="Terima Kasih Mentor" />
+              <img src="terimakasihmentor.jpeg" alt="Terima Kasih Mentor" />
             </div>
             <span class="frame-label">Terima Kasih, Mentor!</span>
           </div>
 
           <div class="gallery-item pos-3" onclick="goToPage('page-6')" title="Buka: Momen Favorit">
             <div class="gold-frame clickable">
-              <img src="gmeet-3.jpeg" alt="Momen Favorit" />
+              <img src="momentfavorit.jpeg" alt="Momen Favorit" />
             </div>
             <span class="frame-label">Momen Favorit</span>
           </div>
 
           <div class="gallery-item pos-4" onclick="goToPage('page-7')" title="Buka: Harapan & Doa Terbaik">
             <div class="gold-frame clickable">
-              <img src="mentor-anma.jpeg" alt="Harapan dan Doa" />
+              <img src="harapan.jpeg" alt="Harapan dan Doa" />
             </div>
             <span class="frame-label">Harapan &amp; Doa</span>
           </div>
@@ -260,7 +275,7 @@
       </div>
     </section>
 
-    <!-- PAGE 5: Terima Kasih, Apresiasi Mentor & Kalimat Sastra -->
+    <!-- PAGE 5: Terima Kasih, Apresiasi Mentor, Kalimat Sastra & 5 Foto Kedua Mentor -->
     <section id="page-5" class="page bg-love-pattern">
       <div class="container anniversary-layout">
         <div class="gold-frame hero-anniv-frame">
@@ -282,15 +297,40 @@
           Terima kasih banyak untuk <strong>Kak Gysa Septi Rahmadani</strong>, <strong>Kak Zakiyatul Mukharomah</strong>, <strong>Kak Anma Andhita</strong>, <strong>Kak Najli Naura Navia</strong>, dan <strong>Kak Natasya Inayah</strong>—termasuk pesan-pesan hangat jelang purna dari Kak Iyi, Kak Anma, dan Ka Naya. Terima kasih sudah menjadi bagian dari cerita kami!
         </p>
 
-        <div class="oval-trio">
-          <div class="oval-gold-frame">
-            <img src="gmeet-1.jpeg" alt="Google Meet 1" />
+        <div class="mentor-second-grid">
+          <div class="mentor-second-card">
+            <div class="oval-gold-frame">
+              <img src="mentor-gysa-2.jpeg" alt="Kak Gysa Septi Rahmadani Foto 2" />
+            </div>
+            <span class="mentor-second-label">Kak Gysa Septi Rahmadani</span>
           </div>
-          <div class="oval-gold-frame offset-down">
-            <img src="gmeet-2.jpeg" alt="Google Meet 2" />
+
+          <div class="mentor-second-card">
+            <div class="oval-gold-frame">
+              <img src="mentor-zakiyatul-2.jpeg" alt="Kak Zakiyatul Mukharomah Foto 2" />
+            </div>
+            <span class="mentor-second-label">Kak Zakiyatul Mukharomah</span>
           </div>
-          <div class="oval-gold-frame">
-            <img src="gmeet-3.jpeg" alt="Google Meet 3" />
+
+          <div class="mentor-second-card">
+            <div class="oval-gold-frame">
+              <img src="mentor-anma-2.jpeg" alt="Kak Anma Andhita Foto 2" />
+            </div>
+            <span class="mentor-second-label">Kak Anma Andhita</span>
+          </div>
+
+          <div class="mentor-second-card">
+            <div class="oval-gold-frame">
+              <img src="mentor-najli-2.jpeg" alt="Kak Najli Naura Navia Foto 2" />
+            </div>
+            <span class="mentor-second-label">Kak Najli Naura Navia</span>
+          </div>
+
+          <div class="mentor-second-card">
+            <div class="oval-gold-frame">
+              <img src="mentor-natasya-2.jpeg" alt="Kak Natasya Inayah Foto 2" />
+            </div>
+            <span class="mentor-second-label">Kak Natasya Inayah</span>
           </div>
         </div>
 
@@ -340,7 +380,7 @@
         <div class="wishes-cake-panel">
           <h2 class="wishes-title">Harapan &amp; Doa Terbaik</h2>
           <div class="cake-card">
-            <img src="gmeet-3.jpeg" alt="Kenangan Bersama Mentor" />
+            <img src="logo-divisi.jpeg" alt="Logo Divisi Edukasi dan Literasi" />
             <span class="cake-tag">Proud of Our Mentors</span>
           </div>
           <br>
@@ -359,15 +399,15 @@
         </div>
 
         <div class="friends-grid">
-          <div class="friend-card"><img src="teman-1.jpeg" alt="Nor Rahmatia" /><div class="friend-name">1. Nor Rahmatia</div><div class="friend-region">Kalimantan Selatan</div></div>
-          <div class="friend-card"><img src="teman-2.jpeg" alt="Yasmin Meylani Putri" /><div class="friend-name">2. Yasmin Meylani Putri</div><div class="friend-region">Kalimantan Barat</div></div>
-          <div class="friend-card"><img src="teman-3.jpeg" alt="Keisha Adila Zahra" /><div class="friend-name">3. Keisha Adila Zahra</div><div class="friend-region">Lampung</div></div>
-          <div class="friend-card"><img src="teman-4.jpeg" alt="Faneza" /><div class="friend-name">4. Faneza</div><div class="friend-region">Sumatra Selatan</div></div>
-          <div class="friend-card"><img src="teman-5.jpeg" alt="Yosmitha Maura Ayu Pattipeilohy" /><div class="friend-name">5. Yosmitha Maura Ayu Pattipeilohy</div><div class="friend-region">Papua Tengah</div></div>
-          <div class="friend-card"><img src="teman-6.jpeg" alt="Mikhaela Modesta Fallo" /><div class="friend-name">6. Mikhaela Modesta Fallo</div><div class="friend-region">NTT</div></div>
-          <div class="friend-card"><img src="teman-7.jpeg" alt="Aurelyvia Zerlinda Putri" /><div class="friend-name">7. Aurelyvia Zerlinda Putri</div><div class="friend-region">Jawa Tengah</div></div>
-          <div class="friend-card"><img src="teman-8.jpeg" alt="Ihsan Nurohman" /><div class="friend-name">8. Ihsan Nurohman</div><div class="friend-region">Jawa Barat</div></div>
-          <div class="friend-card"><img src="teman-9.jpeg" alt="Desti Melinda" /><div class="friend-name">9. Desti Melinda</div><div class="friend-region">Kalimantan Barat</div></div>
+          <div class="friend-card"><img src="teman-01.jpeg" alt="Nor Rahmatia" /><div class="friend-name">1. Nor Rahmatia</div><div class="friend-region">Kalimantan Selatan</div></div>
+          <div class="friend-card"><img src="teman-02.jpeg" alt="Yasmin Meylani Putri" /><div class="friend-name">2. Yasmin Meylani Putri</div><div class="friend-region">Kalimantan Barat</div></div>
+          <div class="friend-card"><img src="teman-03.jpeg" alt="Keisha Adila Zahra" /><div class="friend-name">3. Keisha Adila Zahra</div><div class="friend-region">Lampung</div></div>
+          <div class="friend-card"><img src="teman-04.jpeg" alt="Faneza" /><div class="friend-name">4. Faneza</div><div class="friend-region">Sumatra Selatan</div></div>
+          <div class="friend-card"><img src="teman-05.jpeg" alt="Yosmitha Maura Ayu Pattipeilohy" /><div class="friend-name">5. Yosmitha Maura Ayu Pattipeilohy</div><div class="friend-region">Papua Tengah</div></div>
+          <div class="friend-card"><img src="teman-06.jpeg" alt="Mikhaela Modesta Fallo" /><div class="friend-name">6. Mikhaela Modesta Fallo</div><div class="friend-region">NTT</div></div>
+          <div class="friend-card"><img src="teman-07.jpeg" alt="Aurelyvia Zerlinda Putri" /><div class="friend-name">7. Aurelyvia Zerlinda Putri</div><div class="friend-region">Jawa Tengah</div></div>
+          <div class="friend-card"><img src="teman-08.jpeg" alt="Ihsan Nurohman" /><div class="friend-name">8. Ihsan Nurohman</div><div class="friend-region">Jawa Barat</div></div>
+          <div class="friend-card"><img src="teman-09.jpeg" alt="Desti Melinda" /><div class="friend-name">9. Desti Melinda</div><div class="friend-region">Kalimantan Barat</div></div>
           <div class="friend-card"><img src="teman-10.jpeg" alt="Nazwa Adelia" /><div class="friend-name">10. Nazwa Adelia</div><div class="friend-region">Kalimantan Barat</div></div>
           <div class="friend-card"><img src="teman-11.jpeg" alt="Aisyah Kirana Larasati" /><div class="friend-name">11. Aisyah Kirana Larasati</div><div class="friend-region">Jawa Timur</div></div>
           <div class="friend-card"><img src="teman-12.jpeg" alt="Salsa Indriyani" /><div class="friend-name">12. Salsa Indriyani</div><div class="friend-region">Lampung</div></div>
